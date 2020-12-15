@@ -1,11 +1,11 @@
-- python longtongue.py -h
+- `python longtongue.py -h`
 
-- python longtongue.py -p
+- `python longtongue.py -p`
 
-- python longtongue.py -pl
+- `python longtongue.py -pl`
 
-- python longtongue.py -c
+- `python longtongue.py -c`
 
-- python longtongue.py -cl
+- `python longtongue.py -cl`
 
-- python longtongue.py -v
+- `python longtongue.py -v`
